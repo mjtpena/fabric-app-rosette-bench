@@ -1,0 +1,55 @@
+1
+00:00:03,206 --> 00:00:06,443
+One harsh judge can sink the best sweater in a
+
+2
+00:00:06,443 --> 00:00:10,946
+winter knitwear show while a generous judge inflates every mark.
+
+3
+00:00:11,396 --> 00:00:14,341
+Rosette Bench lays all eighteen entries out on
+
+4
+00:00:14,341 --> 00:00:17,286
+an overhead judging table as pleated rosettes.
+
+5
+00:00:18,209 --> 00:00:22,903
+Each pleat is one judge’s normalised score, so unanimous panels
+
+6
+00:00:22,903 --> 00:00:27,299
+form round rosettes and split panels look visibly lopsided.
+
+7
+00:00:27,749 --> 00:00:32,308
+Switching to the Disagreement lens highlights split panels,
+
+8
+00:00:32,308 --> 00:00:35,939
+and One Judge isolates a single judge’s pleats.
+
+9
+00:00:36,753 --> 00:00:40,229
+The list view shows both raw and normalised ranks
+
+10
+00:00:40,229 --> 00:00:44,343
+side by side, plus under-judged flags and ribbon placings.
+
+11
+00:00:45,149 --> 00:00:49,006
+Ties within half a point resolve transparently in Tiebreak:
+
+12
+00:00:49,006 --> 00:00:54,039
+highest-weighted criterion first, then lower disagreement, then entry number.
+
+13
+00:00:54,489 --> 00:00:58,687
+Built on Microsoft Fabric Apps, Rosette Bench turns
+
+14
+00:00:58,687 --> 00:01:03,049
+panel judging into a fair, auditable ribbon ceremony.
